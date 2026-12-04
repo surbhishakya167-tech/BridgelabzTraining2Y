@@ -5,17 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c0b1d12a-f311-40bc-b939-a9c899f57572" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/AddTwoNumbers.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/AreaOfCircle.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/AverageOfThreeNumbers.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CelsiusToFahrenheit.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/KilometersToMiles.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/PerimeterOfRectangle.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/PowerCalculation.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/SimpleInterest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/VolumeOfCylinder.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Welcome.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,23 +13,28 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "surbhishakya167-tech"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;surbhishakya167-tech&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/surbhishakya167-tech/BridgelabzTraining2Y.git",
-    "accountId": "e7312386-3af9-411a-9eda-423b3c7150e1"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/surbhishakya167-tech/BridgelabzTraining2Y.git&quot;,
+    &quot;accountId&quot;: &quot;e7312386-3af9-411a-9eda-423b3c7150e1&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="3I86iLZGBw2bxO5tK9eOklGc0Cy" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -50,7 +45,6 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "assignment",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "E:/BridgelabzTraining2Y"
   }
